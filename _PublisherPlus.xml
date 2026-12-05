@@ -5,6 +5,8 @@
     <exclude>.git</exclude>
     <exclude>.vscode</exclude>
     <exclude>1.6\Assemblies\RoyalPermitReorderer.pdb</exclude>
+    <exclude>1.7\Assemblies\RoyalPermitReorderer.pdb</exclude>
+    <exclude>About\.lastupdated</exclude>
     <exclude>About\PublishedFileId.txt</exclude>
     <exclude>README.md</exclude>
     <exclude>Release</exclude>

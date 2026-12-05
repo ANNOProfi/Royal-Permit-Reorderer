@@ -6,11 +6,11 @@
     "configurations": [
         {
             "name": "Debug",
-            "type": "clr",
+            "type": "coreclr",
             "request": "launch",
             "preLaunchTask": "build dll debug",
             "args": [],
-            "program": "../../RimWorldWin64.exe",
+            "program": ".vscode/launch.bat",
             "cwd": "${workspaceFolder}",
             "console": "internalConsole",
             "internalConsoleOptions":"neverOpen",
